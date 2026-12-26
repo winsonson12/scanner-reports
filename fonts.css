@@ -1,0 +1,51 @@
+@font-face {
+  font-family: pplxSans;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Curious-Sans-1.002-VF.woff2) format('woff2');
+  font-weight: 300 900;
+  font-style: oblique 0deg 6deg;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: pplxMonoCode;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-Regular.woff2) format('woff2');
+  font-weight: 100 450;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: pplxMonoCode;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-Medium.woff2) format('woff2');
+  font-weight: 451 550;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: pplxMonoCode;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-SemiBold.woff2) format('woff2');
+  font-weight: 551 650;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: pplxMonoCode;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-Bold.woff2) format('woff2');
+  font-weight: 651 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: pplxMonoCodeSymbols;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-Symbols.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+E000-F8FF;
+}
+
+@font-face {
+  font-family: pplxMonoCodeSymbols;
+  src: url(https://frontend-cdn.perplexity.ai/_agi_assets/fonts/Geist-Mono-NF-3.5.1-Symbols-Material.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+F0000-FFFFD;
+}
